@@ -1,17 +1,53 @@
-body {
-    background-color: #f8f9fa;
+
+h2 {
+    font-weight: 800;
+    letter-spacing: -1px;
+    background: linear-gradient(90deg, #2c3e50, #4ca1af); 
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 30px;
 }
 
-.card {
-    transition: transform 0.3s;
+.btn-primary {
+    background: linear-gradient(135deg, #2c3e50 0%, #4ca1af 100%); 
     border: none;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    font-weight: 600;
 }
 
-.card:hover {
-    transform: translateY(-5px); /* Animasi untuk nilai High Level */
+.btn-primary:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(118, 75, 162, 0.4);
+    background: linear-gradient(135deg, #2c3e50 0%, #4ca1af 100%);
 }
 
-#mealContainer {
-    min-height: 200px;
+.btn-warning {
+    background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+    border: none;
+    color: #333 !important;
+    transition: all 0.3s ease;
+}
+
+.btn-warning:hover {
+    background: linear-gradient(135deg, #fda085 0%, #f6d365 100%);
+    transform: scale(1.03);
+    color: #000 !important;
+}
+
+#searchForm {
+    border: 2px solid transparent;
+    background: linear-gradient(white, white) padding-box, 
+                linear-gradient(90deg, #667eea, #764ba2) border-box; 
+    border-radius: 12px;
+}
+
+.badge-kategori {
+    background: linear-gradient(90deg, #656e75, #8e9eab) !important;
+    color: #ffffff !important; 
+    padding: 6px 12px;
+    border-radius: 50px;
+    font-weight: 500;
+    font-size: 0.75rem;
+    width: fit-content;
+    border: none;
 }
